@@ -3,6 +3,8 @@
 - AlderLake (gen 11)
 
 ## tmux
+- install powerline font
+  - `sudo apt-get install -y powerline`
 - `apt-get install -y tmux`
 - https://gist.github.com/jacklty/0473209eb386f65d76532555f68e7312
 
