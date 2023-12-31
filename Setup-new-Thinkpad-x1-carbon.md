@@ -2,10 +2,8 @@
 - Gen 10
 - AlderLake (gen 11)
 
-## tmux
-- install powerline font
-  - `sudo apt-get install -y powerline`
-- `apt-get install -y tmux`
+## tmux & powerline font
+- `apt-get install -y powerline tmux`
 - https://gist.github.com/jacklty/0473209eb386f65d76532555f68e7312
 
 ## Intel IPU6 Camera (MIPI)
