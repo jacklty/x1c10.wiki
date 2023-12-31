@@ -5,7 +5,7 @@
 ## tmux
 - 
 
-## Intel MIPI Camera
+## Intel IPU6 Camera (MIPI)
 - https://wiki.ubuntu.com/Lenovo
   ~~~
   $ sudo apt install linux-modules-ipu6-generic-hwe-22.04 linux-modules-ivsc-generic-hwe-22.04 (For generic kernel, like 6.2.0-32-generic)
@@ -28,3 +28,7 @@
 - https://asdf-vm.com/
 - List of recommended plugins
   - terraform
+
+## Troubleshoot
+### Screen flicking
+- screen tearing/flickering with kernel 5.17 and 5.19 solved with i915.enable_psr=0
