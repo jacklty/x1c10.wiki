@@ -20,7 +20,7 @@
 - Using [Webcam Test](https://webcamtests.com/) to verify if camera works
 
 ## AWS VPN Client
-- Look for the latest libssl1 library from ubuntu (prefix with `libssl1.1_1.1.1f-1ubuntu`)
+- Look for the latest libssl1 library from ubuntu (prefix with `libssl1.1_1.1.1f-1ubuntu` for `amd64`)
   ~~~
   wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2.20_amd64.deb
   sudo apt-get install ./libssl1.1_1.1.1f-1ubuntu2.20_amd64.deb
