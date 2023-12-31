@@ -3,7 +3,8 @@
 - AlderLake (gen 11)
 
 ## tmux
-- 
+- `apt-get install -y tmux`
+- https://gist.github.com/jacklty/0473209eb386f65d76532555f68e7312
 
 ## Intel IPU6 Camera (MIPI)
 - https://wiki.ubuntu.com/Lenovo
