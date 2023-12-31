@@ -24,6 +24,8 @@
   ~~~
   wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2.20_i386.deb
   sudo apt-get install ./libssl1.1_1.1.1f-1ubuntu2.20_i386.deb
+  wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2.20_amd64.deb
+  sudo apt-get install ./libssl1.1_1.1.1f-1ubuntu2.20_amd64.deb
   ~~~
 - Download the AWS VPN Client (deb installation is recommended)
   - https://docs.aws.amazon.com/vpn/latest/clientvpn-user/client-vpn-connect-linux.html
