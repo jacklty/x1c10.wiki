@@ -2,6 +2,9 @@
 - Gen 10
 - AlderLake (gen 11)
 
+## tmux
+- 
+
 ## Intel MIPI Camera
 - https://wiki.ubuntu.com/Lenovo
   ~~~
