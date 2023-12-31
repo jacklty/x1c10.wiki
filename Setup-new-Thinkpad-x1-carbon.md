@@ -1,0 +1,16 @@
+# Lenovo Thinkpad x1 carbon
+- Gen 10
+- AlderLake (gen 11)
+
+## Intel MIPI Camera
+- https://wiki.ubuntu.com/Lenovo
+  ~~~
+  $ sudo apt install linux-modules-ipu6-generic-hwe-22.04 linux-modules-ivsc-generic-hwe-22.04 (For generic kernel, like 6.2.0-32-generic)
+  $ sudo apt install linux-modules-ipu6-oem-22.04c linux-modules-ivsc-oem-22.04c (For oem kernel, like 6.1.0-1021-oem)
+  $ sudo add-apt-repository ppa:oem-solutions-group/intel-ipu6 (This ppa is still in development, might be not stable, in future you don't need this step)
+  $ sudo apt install libcamhal0
+  $ sudo add-apt-repository -r ppa:oem-solutions-group/intel-ipu6 (the ppa will keep updating packages from upstream, might be broken)
+  $ sudo reboot
+  $ gst-launch-1.0 v4l2src ! glimagesink
+  ~~~
+- Using [Webcam Test](https://webcamtests.com/) to verify if camera works
