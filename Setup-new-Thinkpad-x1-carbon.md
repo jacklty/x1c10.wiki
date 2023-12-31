@@ -14,3 +14,14 @@
   $ gst-launch-1.0 v4l2src ! glimagesink
   ~~~
 - Using [Webcam Test](https://webcamtests.com/) to verify if camera works
+
+## AWS VPN Client
+
+## Local Unbound Cache
+
+## Multiple Python interpreters
+
+## asdf (Multiple Runtime Version Manager)
+- https://asdf-vm.com/
+- List of recommended plugins
+  - terraform
