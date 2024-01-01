@@ -37,6 +37,11 @@
 - List of recommended plugins
   - terraform
 
+## Gnome extensions
+- `sudo apt install chrome-gnome-shell gnome-shell-extension-prefs`
+- https://extensions.gnome.org/?ref=itsfoss.com#
+  * `Sound Input & Output Device Chooser`
+
 ## Troubleshoot
 ### Screen flicking
 - screen tearing/flickering with kernel 5.17 and 5.19 solved with i915.enable_psr=0
