@@ -2,6 +2,11 @@
 - Gen 10
 - AlderLake (gen 11)
 
+## Required
+~~~
+sudo apt-get install -y git
+~~~
+
 ## tmux & powerline font
 - `apt-get install -y powerline tmux`
 - https://gist.github.com/jacklty/0473209eb386f65d76532555f68e7312
