@@ -40,7 +40,7 @@ sudo apt-get install -y git
 ## asdf (Multiple Runtime Version Manager)
 - https://asdf-vm.com/
 - List of recommended plugins
-  - terraform
+  - `asdf plugin add terraform`
 
 ## Gnome extensions
 - `sudo apt install chrome-gnome-shell gnome-shell-extension-prefs`
