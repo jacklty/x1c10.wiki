@@ -39,6 +39,7 @@ sudo apt-get install -y git
 
 ## asdf (Multiple Runtime Version Manager)
 - https://asdf-vm.com/
+  - git checkout the latest and update `.bashrc` accordingly
 - List of recommended plugins
   - `asdf plugin add terraform`
 
