@@ -48,6 +48,10 @@ sudo apt-get install -y git
 - https://extensions.gnome.org/?ref=itsfoss.com#
   * `Sound Input & Output Device Chooser`
 
+## docker
+- `docker.io` and `podman-docker` both are not the official docker engine
+- follow the official instruction to install docker: (link)[https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository]
+
 ## Troubleshoot
 ### Screen flicking
 - screen tearing/flickering with kernel 5.17 and 5.19 solved with i915.enable_psr=0
