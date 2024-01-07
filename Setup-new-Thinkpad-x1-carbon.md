@@ -51,7 +51,7 @@ sudo apt-get install -y git
 ## docker
 - `docker.io` and `podman-docker` both are not the official docker engine
 - follow the official instruction to install docker: [link](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository)
-- Finally run `sudo usermod -aG docker $USER` and reboot to grant yourself access to run docker 
+- Finally run `sudo usermod -aG docker $USER` and `suod systemctl restart docker` to grant yourself access to run docker 
 
 ## Troubleshoot
 ### Screen flicking
