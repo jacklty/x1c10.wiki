@@ -50,7 +50,7 @@ sudo apt-get install -y git
 
 ## docker
 - `docker.io` and `podman-docker` both are not the official docker engine
-- follow the official instruction to install docker: (link)[https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository]
+- follow the official instruction to install docker: [link](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository)
 
 ## Troubleshoot
 ### Screen flicking
