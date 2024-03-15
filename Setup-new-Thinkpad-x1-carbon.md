@@ -56,6 +56,7 @@ sudo apt-get install -y git
 ## wine
 - Performance support disabled, consider sysctl dev.i915.perf_stream_paranoid=0
   - update /etc/sysctl.conf, so mesa-intel (graphic driver) would be able to use the kernel interface to boost the performance
+  - more detail: https://wiki.archlinux.org/title/intel_graphics#Enable_performance_support
 
 ## Troubleshoot
 ### Screen flicking
