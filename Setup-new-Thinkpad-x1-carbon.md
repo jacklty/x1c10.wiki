@@ -53,6 +53,10 @@ sudo apt-get install -y git
 - follow the official instruction to install docker: [link](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository)
 - Finally run `sudo usermod -aG docker $USER` and `sudo systemctl restart docker` to grant yourself access to run docker 
 
+## wine
+- Performance support disabled, consider sysctl dev.i915.perf_stream_paranoid=0
+  - update /etc/sysctl.conf, so mesa-intel (graphic driver) would be able to use the kernel interface to boost the performance
+
 ## Troubleshoot
 ### Screen flicking
 - screen tearing/flickering with kernel 5.17 and 5.19 solved with i915.enable_psr=0
