@@ -6,6 +6,7 @@
  3. Right-click and select New > DWORD (32-bit) Value. Click on the newly created DWORD (32-bit) Value and name it `DisableAntiSpyware`.
  4. Double-click on the `DisableAntiSpyware` value and set the Value Data to 1. Keep the Base as Hexadecimal.
 
-# Disable Window Defender
+# Disable Windows Defender
+- Windows Defender is a large collection of programs and no single configuration can fully disable it. The main target is Malware scaner which often gets woken and use a lot CPU cycles in the background.
 - https://www.makeuseof.com/permanently-disable-microsoft-defender-windows-11/
 - 
