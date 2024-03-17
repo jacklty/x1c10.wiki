@@ -19,6 +19,9 @@
 - under “Startup type”, choose the `Disabled` option and click “Apply”
 - restart your computer to complete the procedure
 
+## Disable Transparency and Animation
+- Settings > Accessibility > Turn off both `Transparency effects` and `Animation effects`
+
 ## Disable Search Box Suggestions
 - By default, windows search will reach out internet and does a lot of background loading/parsing which causes severe slow down (UX)
 - From https://www.tomshardware.com/how-to/disable-windows-web-search
