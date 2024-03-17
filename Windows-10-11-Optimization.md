@@ -1,5 +1,6 @@
-# Install Windows 10/11 VM
-## PC can't run Windows 11
+# Windows 10/11 Optimization
+## Windows 11 Pro installation
+### PC can't run Windows 11
 - https://www.trickyways.com/2021/11/install-windows-11-as-a-virtual-machine-using-virtualbox-fix-error-this-pc-cant-run-windows-11/
 - TPM is required for Windows 11 but the check can't be overridden
   - Shift+F10 to bring up `Command Prompt` and run `regedit` to launch `Registry Editor`
@@ -9,7 +10,7 @@
       - BypassSecureBootCheck
       - BypassTPMCheck
     - Close all windows and install again
-## Install without MS Account
+### Install without MS Account
 - https://www.tomshardware.com/how-to/install-windows-11-without-microsoft-account
 
 ## Disable Windows Update
