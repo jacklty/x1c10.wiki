@@ -9,6 +9,8 @@
       - BypassSecureBootCheck
       - BypassTPMCheck
     - Close all windows and install again
+## Install without MS Account
+- https://www.tomshardware.com/how-to/install-windows-11-without-microsoft-account
 
 ## Disable Search Box Suggestions
 - By default, windows search will reach out internet and does a lot of background loading/parsing which causes severe slow down (UX)
