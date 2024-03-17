@@ -14,7 +14,9 @@
 
 ## Disable Windows Update
 - run "services.msc"
-- 
+- right-click on “Windows Update” and then go to “Properties”
+- under “Startup type”, choose the `Disabled` option and click “Apply”
+- restart your computer to complete the procedure
 
 ## Disable Search Box Suggestions
 - By default, windows search will reach out internet and does a lot of background loading/parsing which causes severe slow down (UX)
