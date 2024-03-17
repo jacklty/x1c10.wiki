@@ -13,6 +13,7 @@
 - https://www.tomshardware.com/how-to/install-windows-11-without-microsoft-account
 
 ## Disable Windows Update
+- https://answers.microsoft.com/en-us/windows/forum/all/how-to-stop-windows-11-updates-forever/a78da428-b90c-4779-aab7-297c254a8ef8
 - run "services.msc"
 - right-click on “Windows Update” and then go to “Properties”
 - under “Startup type”, choose the `Disabled` option and click “Apply”
