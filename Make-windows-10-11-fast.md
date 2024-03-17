@@ -1,4 +1,16 @@
-# Disable Search Box Suggestions
+# Install Windows 10/11 VM
+## PC can't run Windows 11
+- https://www.trickyways.com/2021/11/install-windows-11-as-a-virtual-machine-using-virtualbox-fix-error-this-pc-cant-run-windows-11/
+- TPM is required for Windows 11 but the check can't be overridden
+  - Shift+F10 to bring up `Command Prompt` and run `regedit` to launch `Registry Editor`
+  - Navigate to `Computer\HKEY_LOCAL_MACHINE\SYSTEM\Setup`
+    - Create a new Key: `LabConfig`
+    - Add new 2 DWORDS with value 0x0000001 (just `1` hexvalue)
+      - BypassSecureBootCheck
+      - BypassTPMCheck
+    - Close all windows and install again
+
+## Disable Search Box Suggestions
 - By default, windows search will reach out internet and does a lot of background loading/parsing which causes severe slow down (UX)
 - From https://www.tomshardware.com/how-to/disable-windows-web-search
  1. Press Win + S to open Windows Search and type `Regedit`. Click on the Run as administrator button.
@@ -6,7 +18,7 @@
  3. Right-click and select New > DWORD (32-bit) Value. Click on the newly created DWORD (32-bit) Value and name it `DisableAntiSpyware`.
  4. Double-click on the `DisableAntiSpyware` value and set the Value Data to 1. Keep the Base as Hexadecimal.
 
-# Disable Windows Defender
+## Disable Windows Defender
 - Windows Defender is a large collection of programs and no single configuration can fully disable it. The main target is Malware scaner which often gets woken and use a lot CPU cycles in the background.
 - https://www.makeuseof.com/permanently-disable-microsoft-defender-windows-11/
 - 
