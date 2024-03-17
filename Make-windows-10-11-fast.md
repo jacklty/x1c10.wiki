@@ -22,6 +22,13 @@
 ## Disable Transparency and Animation
 - Settings > Accessibility > Turn off both `Transparency effects` and `Animation effects`
 
+## Disable Widgets completely (Win11 only)
+- Run this command as Administrator
+  ~~~
+  Get-AppxPackage -AllUsers | Where-Object {$_.Name -like "*WebExperience*"} | Remove-AppxPackage -AllUsers -ErrorAction SilentlyContinue
+  ~~~
+- https://lazyadmin.nl/win-11/disable-widgets-windows-11/
+
 ## Disable Search Box Suggestions
 - By default, windows search will reach out internet and does a lot of background loading/parsing which causes severe slow down (UX)
 - From https://www.tomshardware.com/how-to/disable-windows-web-search
