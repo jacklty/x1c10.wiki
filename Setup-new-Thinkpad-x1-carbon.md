@@ -12,8 +12,10 @@ sudo apt-get install -y git
 - https://gist.github.com/jacklty/0473209eb386f65d76532555f68e7312
 
 ## Intel IPU6 Camera (MIPI)
+- https://wiki.ubuntu.com/IntelMIPICamera
 - https://wiki.ubuntu.com/Lenovo
-  ~~~
+- ubuntu 22.04 LTS only
+  ~~~ 
   $ sudo apt install linux-modules-ipu6-generic-hwe-22.04 linux-modules-ivsc-generic-hwe-22.04 (For generic kernel, like 6.2.0-32-generic)
   $ sudo apt install linux-modules-ipu6-oem-22.04c linux-modules-ivsc-oem-22.04c (For oem kernel, like 6.1.0-1021-oem)
   $ sudo add-apt-repository ppa:oem-solutions-group/intel-ipu6 (This ppa is still in development, might be not stable, in future you don't need this step)
