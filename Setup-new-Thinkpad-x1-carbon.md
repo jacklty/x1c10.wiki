@@ -7,6 +7,12 @@
 sudo apt-get install -y git
 ~~~
 
+### Others
+~~~
+sudo apt-get install -y traceroute 
+sudo apt-get install -y build-essential
+~~~
+
 ## tmux & powerline font
 - `apt-get install -y powerline tmux`
 - https://gist.github.com/jacklty/0473209eb386f65d76532555f68e7312
