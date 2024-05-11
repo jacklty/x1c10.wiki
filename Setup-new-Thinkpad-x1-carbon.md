@@ -16,12 +16,13 @@ sudo apt-get install -y git
 - https://wiki.ubuntu.com/Lenovo
 - ubuntu 22.04 LTS only
   ~~~ 
-  $ sudo apt install linux-modules-ipu6-generic-hwe-22.04 linux-modules-ivsc-generic-hwe-22.04 (For generic kernel, like 6.2.0-32-generic)
-  $ sudo apt install linux-modules-ipu6-oem-22.04d linux-modules-ivsc-oem-22.04d (For oem kernel, like 6.1.0-1021-oem)
-  $ sudo add-apt-repository ppa:oem-solutions-group/intel-ipu6 (This ppa is still in development, might be not stable, in future you don't need this step)
+  $ sudo apt install linux-modules-ipu6-generic-hwe-22.04 linux-modules-ivsc-generic-hwe-22.04 # (For generic kernel, like 6.2.0-32-generic)
+  $ sudo apt install linux-modules-ipu6-oem-22.04d linux-modules-ivsc-oem-22.04d # (For oem kernel, like 6.1.0-1021-oem)
+  $ sudo add-apt-repository ppa:oem-solutions-group/intel-ipu6 # (This ppa is still in development, might be not stable, in future you don't need this step)
   $ sudo apt install libcamhal0
-  $ sudo add-apt-repository -r ppa:oem-solutions-group/intel-ipu6 (the ppa will keep updating packages from upstream, might be broken)
+  $ sudo add-apt-repository -r ppa:oem-solutions-group/intel-ipu6 # (the ppa will keep updating packages from upstream, might be broken)
   $ sudo reboot
+
   # Test with this command
   $ gst-launch-1.0 v4l2src ! glimagesink
   ~~~
