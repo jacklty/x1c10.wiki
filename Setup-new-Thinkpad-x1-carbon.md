@@ -24,6 +24,7 @@ sudo apt-get install -y git
   $ sudo reboot
   $ gst-launch-1.0 v4l2src ! glimagesink
   ~~~
+  - For #2 cmd, [there are different version of `linux-modules-ipu6-oem`, check this page for the latest one](https://packages.ubuntu.com/search?lang=cs&keywords=linux-modules-ipu6-oem&searchon=names)
 - Using [Webcam Test](https://webcamtests.com/) to verify if camera works
 
 ## AWS VPN Client
