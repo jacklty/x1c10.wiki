@@ -22,6 +22,7 @@ sudo apt-get install -y git
   $ sudo apt install libcamhal0
   $ sudo add-apt-repository -r ppa:oem-solutions-group/intel-ipu6 (the ppa will keep updating packages from upstream, might be broken)
   $ sudo reboot
+  # Test with this command
   $ gst-launch-1.0 v4l2src ! glimagesink
   ~~~
   - For #2 cmd, there are different version of `linux-modules-ipu6-oem`, check [this page](https://packages.ubuntu.com/search?lang=cs&keywords=linux-modules-ipu6-oem&searchon=names) for the latest one
