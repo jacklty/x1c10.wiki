@@ -27,6 +27,7 @@ sudo apt-get install -y git
   $ gst-launch-1.0 v4l2src ! glimagesink
   ~~~
   - For #2 cmd, there are different version of `linux-modules-ipu6-oem`, check [this page](https://packages.ubuntu.com/search?lang=cs&keywords=linux-modules-ipu6-oem&searchon=names) for the latest one
+  - As of 2024-05-11, 22.04.4 LTS works best with `d` right off the bat.
 - Using [Webcam Test](https://webcamtests.com/) to verify if camera works
 
 ## AWS VPN Client
