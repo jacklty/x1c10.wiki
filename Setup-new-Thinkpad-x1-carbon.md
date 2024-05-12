@@ -91,3 +91,6 @@ sudo add-apt-repository --remove ppa:deadsnakes/ppa
 ## Troubleshoot
 ### Screen flicking
 - screen tearing/flickering with kernel 5.17 and 5.19 solved with i915.enable_psr=0
+
+### Power Consumption
+- `apt-get install powertop` and get idea what conume the most power
