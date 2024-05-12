@@ -105,7 +105,7 @@ gsettings set org.gnome.desktop.interface enable-animations false
     # Install VirtualBox 7 on Ubuntu 22.04
     sudo apt install gcc-12 virtualbox-7.0
     # Get the VBOX version for Extension Pack installation
-    VBOX_VERSION=vboxmanage -v | cut -dr -f1
+    VBOX_VERSION=$(vboxmanage -v | cut -dr -f1)
     wget https://download.virtualbox.org/virtualbox/${VBOX_VERSION}/Oracle_VM_VirtualBox_Extension_Pack-${VBOX_VERSION}.vbox-extpack
     sudo vboxmanage extpack install Oracle_VM_VirtualBox_Extension_Pack-${VBOX_VERSION}.vbox-extpack
     ```
@@ -115,6 +115,8 @@ gsettings set org.gnome.desktop.interface enable-animations false
   groups $USER # you should be enlisted in vboxusers
   ```
 - Note: Sound Card Output and Input are so bad and negatively impact the VM so fast (Suggest not to enable them)
+### Uninstall
+- Run `sudo apt remove virtualbox-7.0`
 
 ## wine
 - Performance support disabled, consider sysctl dev.i915.perf_stream_paranoid=0
