@@ -75,9 +75,25 @@ gsettings set org.gnome.desktop.interface enable-animations false
 - Finally run `sudo usermod -aG docker $USER` and `sudo systemctl restart docker` to grant yourself access to run docker 
 
 ## VirtualBox
-- https://www.virtualbox.org/wiki/Linux_Downloads
-  - Get the corresponding version for Ubuntu 22.04 (7.x or 6.x) then install the extension pack
-  - Note: Need to configure the VirtualBox to enable usb emulator
+- Requirements
+  - Install Kernel Headers
+    ```
+    ls -l /usr/src/linux-headers-$(uname -r)
+    # if not found
+    sudo apt-get install linux-headers-$(uname -r)
+    ```
+  - Why? `/sbin/vboxconfig` will fail the installation if kernel headers are not there. 
+    ```
+    This system is currently not set up to build kernel modules.
+    Please install the Linux kernel "header" files matching the current kernel
+    for adding new hardware support to the system.
+    ```
+    - Since 7.0.15, VirtualBox needs to build a kernel driver
+
+- Option 1
+  - https://www.virtualbox.org/wiki/Linux_Downloads
+    - Get the corresponding version for Ubuntu 22.04 (7.x or 6.x) then install the extension pack
+
   - Note: Sound Card Output and Input are so bad and negatively impact the VM so fast (Suggest not to enable them)
 
 ## wine
