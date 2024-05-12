@@ -84,7 +84,7 @@ sudo apt-get install -y build-essential
 # For versions no longer available from default repo, try deadsnake
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt update
-sudo apt install python3.7
+sudo apt install python3.7 python3.7-venv
 sudo add-apt-repository --remove ppa:deadsnakes/ppa
 ```
 
