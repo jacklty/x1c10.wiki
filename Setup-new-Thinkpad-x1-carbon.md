@@ -77,6 +77,11 @@ sudo apt-get install -y build-essential
   - update /etc/sysctl.conf, so mesa-intel (graphic driver) would be able to use the kernel interface to boost the performance
   - more detail: https://wiki.archlinux.org/title/intel_graphics#Enable_performance_support
 
+## Python Development Environment
+- Should use VirtualEnv (-m venv) but need to install various versions of Python yourself
+  - `python3.9 -m venv` or `python3.10 -m venv`
+  - Consider using asdf to manage python versions (Experiment with venv) 
+
 ## Troubleshoot
 ### Screen flicking
 - screen tearing/flickering with kernel 5.17 and 5.19 solved with i915.enable_psr=0
