@@ -101,7 +101,9 @@ sudo add-apt-repository --remove ppa:deadsnakes/ppa
   ```
   git clone --depth=1 https://github.com/tfutils/tfenv.git ~/.tfenv
   echo 'export PATH="$HOME/.tfenv/bin:$PATH"' >> ~/.bash_profile
+  tfenv install 1.5.7
   ```
+  - Use `TFENV_TERRAFORM_VERSION` or `.terraform-version` file to use different versions of Terraform
 
 ## Troubleshoot
 ### Screen flicking
