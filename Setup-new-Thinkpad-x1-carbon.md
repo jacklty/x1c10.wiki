@@ -95,6 +95,14 @@ sudo apt install python3.7 python3.7-venv
 sudo add-apt-repository --remove ppa:deadsnakes/ppa
 ```
 
+# Terraform
+- Install tfenv
+  - https://github.com/tfutils/tfenv?tab=readme-ov-file#manual
+  ```
+  git clone --depth=1 https://github.com/tfutils/tfenv.git ~/.tfenv
+  echo 'export PATH="$HOME/.tfenv/bin:$PATH"' >> ~/.bash_profile
+  ```
+
 ## Troubleshoot
 ### Screen flicking
 - screen tearing/flickering with kernel 5.17 and 5.19 solved with i915.enable_psr=0
