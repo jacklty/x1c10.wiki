@@ -81,6 +81,7 @@ sudo apt-get install -y build-essential
 - Should use VirtualEnv (-m venv) but need to install various versions of Python yourself
 - `python3.9 -m venv` or `python3.10 -m venv`
 ```
+# For versions no longer available from default repo, try deadsnake
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt update
 sudo apt install python3.7
