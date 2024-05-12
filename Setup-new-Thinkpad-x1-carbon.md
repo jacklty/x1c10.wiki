@@ -90,11 +90,31 @@ gsettings set org.gnome.desktop.interface enable-animations false
     ```
     - Since 7.0.15, VirtualBox needs to build a kernel driver
 
-- Option 1
-  - https://www.virtualbox.org/wiki/Linux_Downloads
-    - Get the corresponding version for Ubuntu 22.04 (7.x or 6.x) then install the extension pack
-
-  - Note: Sound Card Output and Input are so bad and negatively impact the VM so fast (Suggest not to enable them)
+- Option 1 (deb package)
+  - Get the corresponding version for Ubuntu 22.04 (7.x or 6.x) then install the extension pack
+    - https://www.virtualbox.org/wiki/Linux_Downloads
+- Option 2 (Install from a virtualbox repo)
+  - https://linuxiac.com/how-to-install-virtualbox-on-ubuntu-22-04/
+    ```
+    # Import VirtualBox’s Repo GPG Key
+    wget -O- https://www.virtualbox.org/download/oracle_vbox_2016.asc | sudo gpg --dearmor --yes --output /usr/share/keyrings/oracle-virtualbox-2016.gpg
+    # Add VirtualBox Repo to Ubuntu 22.04
+    echo "deb [arch=amd64 signed-by=/usr/share/keyrings/oracle-virtualbox-2016.gpg] http://download.virtualbox.org/virtualbox/debian $(lsb_release -cs) contrib" | sudo tee /etc/apt/sources.list.d/virtualbox.list
+    # Run System Update
+    sudo apt update
+    # Install VirtualBox 7 on Ubuntu 22.04
+    sudo apt install gcc-12 virtualbox-7.0
+    # Get the VBOX version for Extension Pack installation
+    VBOX_VERSION=vboxmanage -v | cut -dr -f1
+    wget https://download.virtualbox.org/virtualbox/${VBOX_VERSION}/Oracle_VM_VirtualBox_Extension_Pack-${VBOX_VERSION}.vbox-extpack
+    sudo vboxmanage extpack install Oracle_VM_VirtualBox_Extension_Pack-${VBOX_VERSION}.vbox-extpack
+    ```
+- Finally
+  ```
+  sudo usermod -a -G vboxusers $USER
+  groups $USER # you should be enlisted in vboxusers
+  ```
+- Note: Sound Card Output and Input are so bad and negatively impact the VM so fast (Suggest not to enable them)
 
 ## wine
 - Performance support disabled, consider sysctl dev.i915.perf_stream_paranoid=0
