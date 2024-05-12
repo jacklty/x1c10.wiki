@@ -79,8 +79,13 @@ sudo apt-get install -y build-essential
 
 ## Python Development Environment
 - Should use VirtualEnv (-m venv) but need to install various versions of Python yourself
-  - `python3.9 -m venv` or `python3.10 -m venv`
-  - Consider using asdf to manage python versions (Experiment with venv) 
+- `python3.9 -m venv` or `python3.10 -m venv`
+```
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt update
+sudo apt install python3.7
+sudo add-apt-repository --remove ppa:deadsnakes/ppa
+```
 
 ## Troubleshoot
 ### Screen flicking
