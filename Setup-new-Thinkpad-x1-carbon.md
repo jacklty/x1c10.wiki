@@ -113,3 +113,5 @@ sudo add-apt-repository --remove ppa:deadsnakes/ppa
 ### Power Consumption
 - `sudo apt install lm-sensors psensor`
 - `apt-get install powertop` and get idea what conume the most power (cli) or run `sensors`
+- power-profiles-daemon
+  - `powerprofileclt get|list`
