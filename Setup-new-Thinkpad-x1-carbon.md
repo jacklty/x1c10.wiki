@@ -67,6 +67,7 @@ gsettings set org.gnome.desktop.interface enable-animations false
 - `sudo apt install chrome-gnome-shell gnome-shell-extension-prefs`
 - https://extensions.gnome.org/?ref=itsfoss.com#
   * `Sound Input & Output Device Chooser`
+  * `CPU Power Manager`
 
 ## docker
 - `docker.io` and `podman-docker` both are not the official docker engine
