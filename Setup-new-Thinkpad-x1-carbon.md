@@ -61,7 +61,7 @@ gsettings set org.gnome.desktop.interface enable-animations false
 - https://asdf-vm.com/
   - git checkout the latest and update `.bashrc` accordingly
 - List of recommended plugins
-  - `asdf plugin add terraform`
+  - `asdf plugin add terraform` # use tfenv instead
 
 ## Gnome extensions
 - `sudo apt install chrome-gnome-shell gnome-shell-extension-prefs`
