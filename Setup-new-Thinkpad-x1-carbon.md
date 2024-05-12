@@ -14,6 +14,12 @@ sudo apt-get install -y traceroute
 sudo apt-get install -y build-essential
 ~~~
 
+### Tweaks
+~~~
+# Disable animation
+gsettings set org.gnome.desktop.interface enable-animations false
+~~~
+
 ## tmux & powerline font
 - `apt-get install -y powerline tmux`
 - https://gist.github.com/jacklty/0473209eb386f65d76532555f68e7312
