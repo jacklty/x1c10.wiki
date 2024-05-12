@@ -66,6 +66,12 @@ sudo apt-get install -y build-essential
 - follow the official instruction to install docker: [link](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository)
 - Finally run `sudo usermod -aG docker $USER` and `sudo systemctl restart docker` to grant yourself access to run docker 
 
+## VirtualBox
+- https://www.virtualbox.org/wiki/Linux_Downloads
+  - Get the corresponding version for Ubuntu 22.04 (7.x or 6.x) then install the extension pack
+  - Note: Need to configure the VirtualBox to enable usb emulator
+  - Note: Sound Card Output and Input are so bad and negatively impact the VM so fast (Suggest not to enable them)
+
 ## wine
 - Performance support disabled, consider sysctl dev.i915.perf_stream_paranoid=0
   - update /etc/sysctl.conf, so mesa-intel (graphic driver) would be able to use the kernel interface to boost the performance
