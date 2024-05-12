@@ -25,7 +25,7 @@ and
 1. Open Start.
 2. Search for gpedit.msc and launch the Local Group Policy Editor.
 3. Navigate to the following path: Computer Configuration > Administrative Templates > Windows Components > Windows Update > Manage end user experience
-4. Double-click "Configure Automatic Updates" and configure as required.
+4. Double-click "Configure Automatic Updates" and configure as `Disabled`.
 
 ## Disable Transparency and Animation
 - Settings > Accessibility > Turn off both `Transparency effects` and `Animation effects`
