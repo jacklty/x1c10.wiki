@@ -155,3 +155,5 @@ sudo add-apt-repository --remove ppa:deadsnakes/ppa
   - `powerprofileclt get|list`
 - Check battery condition
   - `LC_ALL=C upower --enumerate |  awk '/BAT/'| xargs upower -i`
+- check system-sleep and suspend
+  - `cat /var/log/syslog | grep 'systemd-sleep'`
