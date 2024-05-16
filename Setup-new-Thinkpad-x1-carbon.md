@@ -153,3 +153,5 @@ sudo add-apt-repository --remove ppa:deadsnakes/ppa
 - `apt-get install powertop` and get idea what conume the most power (cli) or run `sensors`
 - power-profiles-daemon
   - `powerprofileclt get|list`
+- Check battery condition
+  - `LC_ALL=C upower --enumerate |  awk '/BAT/'| xargs upower -i`
