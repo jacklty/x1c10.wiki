@@ -12,6 +12,7 @@ Controller on RPI3
   - monogodb has stopped the support of arm64 v8.0 (but not rpi 5 as it is arm64 v8.2)
   - https://github.com/themattman/mongodb-raspberrypi-binaries
   - https://github.com/themattman/mongodb-raspberrypi-docker
+    - replace with "FROM ghcr.io/linuxserver/baseimage-ubuntu:jammy" (very light)
 
 ~~~
 # Using wget assumes network connection. Can also copy with USB.
