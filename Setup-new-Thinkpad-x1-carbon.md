@@ -52,6 +52,8 @@ gsettings set org.gnome.desktop.interface enable-animations false
   ~~~
 - Download the AWS VPN Client (deb installation is recommended)
   - https://docs.aws.amazon.com/vpn/latest/clientvpn-user/client-vpn-connect-linux.html
+- Note: No idea why docker build will lose internet connectivity after using AWS VPN Client
+  - :thinking: https://www.reddit.com/r/aws/comments/uhskba/dear_aws_please_stop_your_vpn_client_from_fucking/
 
 ## Local Unbound Cache
 
