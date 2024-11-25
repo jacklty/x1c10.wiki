@@ -24,3 +24,16 @@ First, boot to Ubuntu from a USB/CD. Open a terminal and run sudo add-apt-reposi
 Once the administrator account has been enabled, boot into Windows. Sign in to the administrator account and follow the steps above to remove the Ngc folder.
 ```
 - Just navigate the `Ngc` folder and shift-del everything then reboot
+
+# Block wifi ssid
+```
+netsh wlan show filters
+netsh wlan add filter permission=block ssid="Hello_world" networktype=infrastructure
+netsh wlan delete filter permission=block ssid="Fios-AHEPF" networktype=infrastructure
+```
+
+## Block all with approval list
+```
+netsh wlan add filter permission=denyall networktype=infrastructure
+netsh wlan add filter permission=allow ssid="Fishy NNetwork" networktype=infrastructure
+```
