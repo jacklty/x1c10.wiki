@@ -37,3 +37,7 @@ netsh wlan delete filter permission=block ssid="Fios-AHEPF" networktype=infrastr
 netsh wlan add filter permission=denyall networktype=infrastructure
 netsh wlan add filter permission=allow ssid="Fishy NNetwork" networktype=infrastructure
 ```
+
+# Disable video preview in bing
+- First re-enable the `Block` option for media autoplay through [edge://flages](edge://flags)
+![image](https://github.com/user-attachments/assets/c0972294-66f1-4b37-b2e5-deac037a19b3)
