@@ -41,3 +41,5 @@ netsh wlan add filter permission=allow ssid="Fishy NNetwork" networktype=infrast
 # Disable video preview in bing
 - First re-enable the `Block` option for media autoplay through [edge://flages](edge://flags)
 ![image](https://github.com/user-attachments/assets/c0972294-66f1-4b37-b2e5-deac037a19b3)
+- In edge browser, go to `Settings` -> `Cookies and Site Permissions` -> `Media Autoplay`, then set it with `Block`
+  - Unfortunately, the group policy for this only set with `Limit` for disabled, which does not stop previewing the video in Bing search.
