@@ -8,6 +8,38 @@ sudo apt-get install -y git
 sudo apt-get install gnome-tweaks
 ~~~
 
+### Power Management for ThinkPad
+~~~
+sudo apt-get install -y tlp tlp-rdw
+~~~
+
+- Verify TLP Status
+  - Check if TLP is running:
+    ~~~
+    sudo systemctl status tlp
+    ~~~
+- View TLP's current configuration and power-saving status:
+  ~~~
+  sudo tlp-stat -s
+  ~~~
+  - If it shows "TLP power save = enabled", then TLP is active[5](https://forums.linuxmint.com/viewtopic.php?t=199662).
+- Display all power settings:
+  ~~~
+  sudo tlp-stat
+  ~~~
+- Monitor Temperature
+  - To check your laptop's temperature:
+    ~~~
+    sudo tlp-stat -t
+    ~~~
+    - This command will display the temperatures and fan speeds of your system[1](https://www.tecmint.com/tlp-increase-and-optimize-linux-battery-life/).
+- Optimize for Cooling
+  - To keep your laptop cooler:
+    - Force battery mode even when plugged in:
+      ~~~
+      sudo tlp bat
+      ~~~
+
 ### Others
 ~~~
 sudo apt-get install -y traceroute 
