@@ -5,7 +5,7 @@
 ## Required
 ~~~
 sudo apt-get install -y git
-sudo apt-get install gnome-tweaks
+sudo apt-get install -y gnome-tweaks
 ~~~
 
 ### Power Management for ThinkPad
