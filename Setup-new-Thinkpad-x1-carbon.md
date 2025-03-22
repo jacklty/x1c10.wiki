@@ -76,16 +76,18 @@ gsettings set org.gnome.desktop.interface enable-animations false
     - As of 2024-05-05, `24.04 LTS` (Apr-25 release) doesn't work due to the signed firmware not matching.
 - Using [Webcam Test](https://webcamtests.com/) to verify if camera works
 
-## AWS VPN Client
-- Look for the latest libssl1 library from ubuntu (prefix with `libssl1.1_1.1.1f-1ubuntu` for `amd64`)
+## ~~AWS VPN Client~~
+- ~~Look for the latest libssl1 library from ubuntu (prefix with `libssl1.1_1.1.1f-1ubuntu` for `amd64`)~~
   ~~~
   wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2.20_amd64.deb
   sudo apt-get install ./libssl1.1_1.1.1f-1ubuntu2.20_amd64.deb
   ~~~
-- Download the AWS VPN Client (deb installation is recommended)
+- ~~Download the AWS VPN Client (deb installation is recommended)~~
   - https://docs.aws.amazon.com/vpn/latest/clientvpn-user/client-vpn-connect-linux.html
-- Note: No idea why docker build will lose internet connectivity after using AWS VPN Client
+- ~~Note: No idea why docker build will lose internet connectivity after using AWS VPN Client~~
   - :thinking: https://www.reddit.com/r/aws/comments/uhskba/dear_aws_please_stop_your_vpn_client_from_fucking/
+
+> **_NOTE:_**  AWS VPN now supports newer libssl now
 
 ## Local Unbound Cache
 
