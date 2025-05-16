@@ -76,6 +76,28 @@ gsettings set org.gnome.desktop.interface enable-animations false
     - As of 2024-05-05, `24.04 LTS` (Apr-25 release) doesn't work due to the signed firmware not matching.
 - Using [Webcam Test](https://webcamtests.com/) to verify if camera works
 
+### As-of 2025-05-16, Lenovo now provides driver working for x1cg10 on Ubuntu 24.04.2 LTS (verified)
+[link](https://wiki.ubuntu.com/Lenovo#The_Intel_MIPI_Camera)
+```
+Ubuntu LTS 24.04
+It supports Intel MIPI camera on some Ubuntu certified Tiger Lake, Alder Lake, Raptor Lake, and Meteor Lake platforms via [OEM metapackages](https://wiki.ubuntu.com/DeveloperMembershipBoard/KnowledgeBase#Canonical_OEM_metapackage_packageset).
+
+TGL/ADL/RPL/MTL
+$ sudo apt-get install --no-install-recommends --yes \
+    linux-generic-hwe-24.04 \
+    linux-modules-ipu6-generic-hwe-24.04 \
+    linux-modules-usbio-generic-hwe-24.04
+Work In Progress
+
+LNL/ARL
+$ sudo apt-get install --no-install-recommends --yes \
+    linux-oem-24.04b \
+    linux-modules-ipu6-oem-24.04b \
+    linux-modules-ipu7-oem-24.04b \
+    linux-modules-vision-oem-24.04b \
+    linux-modules-usbio-oem-24.04b 
+```
+
 ## ~~AWS VPN Client~~
 > **_NOTE:_**  AWS VPN now supports newer libssl now
 - ~~Look for the latest libssl1 library from ubuntu (prefix with `libssl1.1_1.1.1f-1ubuntu` for `amd64`)~~
