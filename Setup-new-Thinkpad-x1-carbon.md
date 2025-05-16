@@ -132,6 +132,8 @@ $ sudo apt-get install --no-install-recommends --yes \
 - Finally run `sudo usermod -aG docker $USER` and `sudo systemctl restart docker` to grant yourself access to run docker 
 
 ## VirtualBox
+> Note: Use VMWare Workstation instead as VirtualBox 7 always crash the windows VM (as-of 2025-02-15). VMWare Workstation is more stable and performant.
+
 - Requirements
   - Install Kernel Headers
     ```
