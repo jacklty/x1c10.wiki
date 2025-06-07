@@ -131,6 +131,11 @@ $ sudo apt-get install --no-install-recommends --yes \
 - follow the official instruction to install docker: [link](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository)
 - Finally run `sudo usermod -aG docker $USER` and `sudo systemctl restart docker` to grant yourself access to run docker 
 
+## Vmware Workstation
+- GNOME via Wayland (Ubuntu 22+) does not work well with VMware Workstation when it comes to Keyboard Grabbing, because wayland restricts global keyboard grabbing and VMWare Workstation can only partial pick up some keyboard combination. (e.g. Alt-Tab remains on host but still impact the guest OS partially, so it messed up keyboard processing unless I restart RDP/NX, etc)
+- No workaround atm, but we can switch GNOME entirely via x11 (working promising well with Ubuntu 20.0x)
+  - `sudo nano /etc/gdm3/custom.conf` and uncomment `WaylandEnable=false` then restart
+
 ## VirtualBox
 > Note: Use VMWare Workstation instead as VirtualBox 7 always crash the windows VM (as-of 2025-02-15). VMWare Workstation is more stable and performant.
 
