@@ -99,7 +99,7 @@ $ sudo apt-get install --no-install-recommends --yes \
 ```
 
 ## ~~AWS VPN Client~~
-> **_NOTE:_**  AWS VPN now supports newer libssl now
+> **_NOTE:_**  AWS VPN now supports newer libssl now ([link#option2](https://docs.aws.amazon.com/vpn/latest/clientvpn-user/client-vpn-connect-linux-install.html))
 - ~~Look for the latest libssl1 library from ubuntu (prefix with `libssl1.1_1.1.1f-1ubuntu` for `amd64`)~~
   ~~~
   wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2.20_amd64.deb
