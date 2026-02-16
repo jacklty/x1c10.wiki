@@ -138,6 +138,7 @@ $ sudo apt-get install --no-install-recommends --yes \
 
 ### [VMWARE workstation breaks after Kernel upgrade](https://community.broadcom.com/vmware-cloud-foundation/question/vmware-workstation-breaks-after-kernel-upgrade)
 - With Ubuntu 24.04 and 6.17.0+, the build process no longer work when starting vmware workstation. Patching is required
+- ~/shared/vmware-host-modules
 ```
 git clone https://github.com/Technogeezer50/vmware-host-modules.git
 cd vmware-host-modules
