@@ -135,6 +135,37 @@ $ sudo apt-get install --no-install-recommends --yes \
 - GNOME via Wayland (Ubuntu 22+) does not work well with VMware Workstation when it comes to Keyboard Grabbing, because wayland restricts global keyboard grabbing and VMWare Workstation can only partial pick up some keyboard combination. (e.g. Alt-Tab remains on host but still impact the guest OS partially, so it messed up keyboard processing unless I restart RDP/NX, etc) ([link](https://wayland.app/protocols/xwayland-keyboard-grab-unstable-v1))
 - No workaround atm, but we can switch GNOME entirely via x11 (working promising well with Ubuntu 20.0x)
   - `sudo nano /etc/gdm3/custom.conf` and uncomment `WaylandEnable=false` then restart
+- [VMWARE workstation breaks after Kernel upgrade](https://community.broadcom.com/vmware-cloud-foundation/question/vmware-workstation-breaks-after-kernel-upgrade)
+```
+git clone https://github.com/Technogeezer50/vmware-host-modules.git
+cd vmware-host-modules
+
+# Check out the latest commit to the workstation-17.6.4 branch
+
+git checkout workstation-17.6.4
+
+# Now you can go ahead and make the modules
+
+make
+
+# If module compilation is successful, install the new modules
+
+sudo make install
+sudo systemctl stop vmware
+sudo systemctl start vmware
+
+# The modules should now be installed and working,.
+# It's up to you at this point if you want to tar up the updated module sources and copy them to
+# the /usr/lib/vmware/modules/source directory per the instructions in the INSTALL file so that Workstation can
+# recompile them for you the next time the kernel changes. If you don't do this, you will need to run the following each time
+# the kernel is updated:
+
+make clean
+make
+sudo make install
+sudo systemctl stop vmware
+sudo systemctl start vmware
+```
 
 ## VirtualBox
 > Note: Use VMWare Workstation instead as VirtualBox 7 always crash the windows VM (as-of 2025-02-15). VMWare Workstation is more stable and performant.
