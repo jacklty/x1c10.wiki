@@ -135,7 +135,9 @@ $ sudo apt-get install --no-install-recommends --yes \
 - GNOME via Wayland (Ubuntu 22+) does not work well with VMware Workstation when it comes to Keyboard Grabbing, because wayland restricts global keyboard grabbing and VMWare Workstation can only partial pick up some keyboard combination. (e.g. Alt-Tab remains on host but still impact the guest OS partially, so it messed up keyboard processing unless I restart RDP/NX, etc) ([link](https://wayland.app/protocols/xwayland-keyboard-grab-unstable-v1))
 - No workaround atm, but we can switch GNOME entirely via x11 (working promising well with Ubuntu 20.0x)
   - `sudo nano /etc/gdm3/custom.conf` and uncomment `WaylandEnable=false` then restart
-- [VMWARE workstation breaks after Kernel upgrade](https://community.broadcom.com/vmware-cloud-foundation/question/vmware-workstation-breaks-after-kernel-upgrade)
+
+### [VMWARE workstation breaks after Kernel upgrade](https://community.broadcom.com/vmware-cloud-foundation/question/vmware-workstation-breaks-after-kernel-upgrade)
+- With Ubuntu 24.04 and 6.17.0+, the build process no longer work when starting vmware workstation. Patching is required
 ```
 git clone https://github.com/Technogeezer50/vmware-host-modules.git
 cd vmware-host-modules
