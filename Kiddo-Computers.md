@@ -44,8 +44,13 @@ netsh wlan add filter permission=allow ssid="Fishy NNetwork" networktype=infrast
 - In edge browser, go to `Settings` -> `Cookies and Site Permissions` -> `Media Autoplay`, then set it with `Block`
   - Unfortunately, the group policy for this only set with `Limit` for disabled, which does not stop previewing the video in Bing search.
 
-# Disable `Mobile Hotspot`
+# Disable `Mobile Hotspot` so they can't bypass with unmanaged machine (install proxy to defeat the firewalla)
 ```
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\PolicyManager\current\device\Connectivity]
+"AllowTethering"=dword:00000000
+
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Network Connections]
-"NC_AllowMobileHotspot"=dword:00000000
+"NC_ShowSharedAccessUI"=dword:00000000
 ```
