@@ -6,5 +6,6 @@
     - A black Command Prompt window will pop up on top of the setup screen.
     - Click inside the black window, type the following command exactly, and press Enter:cmd
       ~~~
-      OOBE\BYPASSNRO
+      start ms-cxh:localonly
       ~~~
+    - create a local account (e.g. Parent_Admin) and it will skip the sign-in setup 
