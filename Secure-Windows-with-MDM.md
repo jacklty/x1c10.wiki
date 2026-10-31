@@ -16,3 +16,10 @@
   ~~~
   - it will install the Dell Management Service and resolves all missing dependencies
 - Run `Dell Command | Update` App to install official driver updates
+
+# Disable Windows Recovery Environment (WinRE via Shift Restart) and System reset configuration
+- Powershell commands
+  ~~~
+  reagentc /disable
+  reagentc /info
+  ~~~
