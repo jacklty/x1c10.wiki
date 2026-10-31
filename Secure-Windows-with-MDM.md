@@ -9,7 +9,7 @@
       start ms-cxh:localonly
       ~~~
     - create a local account (e.g. Parent_Admin) and it will skip the sign-in setup
-# Dell Command Update
+# [Optional] Dell Command Update
 - Right click on Window Start Button and launch terminal (Powershell)
   ~~~
   winget install --id Dell.CommandUpdate
