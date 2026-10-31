@@ -15,4 +15,4 @@
   winget install --id Dell.CommandUpdate
   ~~~
   - it will install the Dell Management Service and resolves all missing dependencies
-- Run `Dell Command | Update` App to check for update
+- Run `Dell Command | Update` App to install official driver updates
