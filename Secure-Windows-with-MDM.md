@@ -8,4 +8,11 @@
       ~~~
       start ms-cxh:localonly
       ~~~
-    - create a local account (e.g. Parent_Admin) and it will skip the sign-in setup 
+    - create a local account (e.g. Parent_Admin) and it will skip the sign-in setup
+# Dell Command Update
+- Right click on Window Start Button and launch terminal (Powershell)
+  ~~~
+  winget install --id Dell.CommandUpdate
+  ~~~
+  - it will install the Dell Management Service and resolves all missing dependencies
+- Run `Dell Command | Update` App to check for update
